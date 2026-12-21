@@ -1,4 +1,12 @@
 # Weather2Geo
+> [!IMPORTANT]
+> Weather2Geo is now available as a web application with improved
+> matching accuracy, fuzzy weather matching, and an interactive map.
+> No setup needed. 
+>
+> **[Try Weather2Geo online](https://elliott.diy/projects/weather2geo/)**
+>
+
 > If you find this project useful, please consider leaving a ⭐, it helps others discover the tool and supports continued development.
 ## Overview
 
